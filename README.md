@@ -22,3 +22,4 @@ types and narrowing, functions (overloads, compose, memoize, curry), array helpe
 - `emitter.ts` - type safe event emitter (event names and payloads checked at compile time)
 - `schema.ts` - mini zod clone, infers the ts type from the validator
 - `collections.ts` - LRU cache, priority queue, dijkstra, trie
+- `deep.ts` - deepClone (handles dates and maps), deepMerge, flatten/unflatten with dot paths
